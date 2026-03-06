@@ -1,0 +1,9 @@
+.common-container {
+  @apply flex-1 items-center justify-start w-full max-w-5xl mx-auto p-4 md:p-8;
+}
+
+.user-container {
+  @apply flex flex-col flex-1 items-center justify-start w-full gap-9;
+}
+
+// ... rest of the CSS stays the same ... 
